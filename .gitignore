@@ -1,0 +1,7 @@
+# Apne secrets aur order data GitHub par na jayein
+settings.json
+orders_state.json
+*.tmp
+__pycache__/
+*.pyc
+.vscode/
